@@ -1,0 +1,9 @@
+<nav style="background: #f8f9fa; padding: 10px; margin-bottom: 20px;">
+  <a routerLink="/home" routerLinkActive="active">Home</a>
+  @if (!isLoggedIn) {
+    <a routerLink="/login" routerLinkActive="active" style="margin-left: 10px;">Login</a>
+    <a routerLink="/register" routerLinkActive="active" style="margin-left: 10px;">Register</a>
+  } @else {
+    <a (click)="logout()" style="margin-left: 10px; cursor: pointer;">Logout</a>
+  }
+</nav>

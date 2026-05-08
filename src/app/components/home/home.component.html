@@ -1,0 +1,8 @@
+<div class="home-container">
+  <h2>Welcome to FastAPI Angular App</h2>
+  <div *ngIf="user">
+    <p>Logged in as: {{ user.username }}</p>
+    <p>Email: {{ user.email }}</p>
+  </div>
+  <button (click)="logout()">Logout</button>
+</div>
